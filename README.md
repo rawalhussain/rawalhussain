@@ -58,13 +58,6 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rawalhussain&layout=compact&theme=radical)
 
-</br>
-
-### Trophies:
-[![trophy](https://github-profile-trophy.vercel.app/?username=rawalhussain&theme=onedark&rank=SS,S,SSS,A,AA,AAA,B,C)](https://github.com/ryo-ma/github-profile-trophy)
-
-</br>
-
 ---
 
 <h3 align="center">🚀 “Code. Build. Optimize. Repeat.”</h3>
